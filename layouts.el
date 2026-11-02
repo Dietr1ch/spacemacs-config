@@ -22,7 +22,7 @@
 	)
 
 (spacemacs|define-custom-layout "Nix"
-	:binding "s"
+	:binding "n"
 	:body
 	(treemacs-do-switch-workspace "Nix")
 
