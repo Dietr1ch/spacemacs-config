@@ -49,3 +49,13 @@
 	(split-window-right-and-focus)
 	(find-file "~/Notes/Personal/Blog/index.html")
 	)
+
+(spacemacs|define-custom-layout "0d"
+	:binding "0"
+	:body
+	(treemacs-do-switch-workspace "0d")
+
+	(find-file "/0/docs-company/README.org")
+	(split-window-right-and-focus)
+	(find-file "/0/docs-concepts/README.org")
+	)
