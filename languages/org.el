@@ -155,7 +155,7 @@
 	"<DEL> r i"   'org-roam-node-insert
 
 	"<DEL> r s"   'org-roam-db-sync
-	"<DEL> r g"   'org-roam-ui-mode
+	"<DEL> r g"   #'org-roam-ui-mode
 	"<DEL> r c"   'org-id-get-create
 	"<DEL> r C"   'org-roam-extract-subtree
 	"<DEL> r b"   'org-roam-buffer-toggle
