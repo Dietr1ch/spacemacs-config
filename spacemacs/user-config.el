@@ -208,18 +208,24 @@
 	"<DEL> h" 'eldoc-doc-buffer
 	)
 
+(defun insert-command ()
+	"Insert the output from a shell command"
+	(interactive)
+	(shell-command (read-shell-command "Shell command: ") t)
+	)
 (spacemacs/set-leader-keys
 	;; Missing shortcuts
-	"i c" 'insert-char
-	"i C" 'clipboard/paste-from
-	"x T" 'titlecase-region
+	"i c" #'insert-char
+	"i C" #'clipboard/paste-from
+	"i !" #'insert-command
+	"x T" #'titlecase-region
 
 	;; Bug fixes
-	"<SPC>" 'spacemacs/helm-M-x-fuzzy-matching
-	"q q" 'delete-frame
+	"<SPC>" #'spacemacs/helm-M-x-fuzzy-matching
+	"q q"   #'delete-frame
 
 	;; Quick shortcuts
-	"<DEL> <SPC>" 'helm-semantic
+	"<DEL> <SPC>" #'helm-semantic
 	)
 
 ;; Shortcuts
