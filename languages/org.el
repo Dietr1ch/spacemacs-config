@@ -141,31 +141,31 @@
 
 
 (spacemacs/set-leader-keys
-	"<DEL> <DEL>" 'org-roam-node-find/default
-	"-" 'org-roam-node-find/default
-	"i r" 'org-roam-node-insert
-	"<DEL> O" 'org-mode
+	"<DEL> <DEL>" #'org-roam-node-find/default
+	"-"           #'org-roam-node-find/default
+	"i r"         #'org-roam-node-insert
+	"<DEL> O"     #'org-mode
 
 	;; Roam
-	"<DEL> r f"   'org-roam-node-find/default
-	"<DEL> r F F" 'org-roam-node-find
-	"<DEL> r F m" 'org-roam-node-find/mtg
-	"<DEL> r F t" 'org-roam-node-find/tag
-	"<DEL> r F T" 'org-roam-node-find/transcripts
-	"<DEL> r i"   'org-roam-node-insert
+	"<DEL> r f"   #'org-roam-node-find/default
+	"<DEL> r F F" #'org-roam-node-find
+	"<DEL> r F m" #'org-roam-node-find/mtg
+	"<DEL> r F t" #'org-roam-node-find/tag
+	"<DEL> r F T" #'org-roam-node-find/transcripts
+	"<DEL> r i"   #'org-roam-node-insert
 
-	"<DEL> r s"   'org-roam-db-sync
+	"<DEL> r s"   #'org-roam-db-sync
 	"<DEL> r g"   #'org-roam-ui-mode
-	"<DEL> r c"   'org-id-get-create
-	"<DEL> r C"   'org-roam-extract-subtree
-	"<DEL> r b"   'org-roam-buffer-toggle
+	"<DEL> r c"   #'org-id-get-create
+	"<DEL> r C"   #'org-roam-extract-subtree
+	"<DEL> r b"   #'org-roam-buffer-toggle
 
 	;; Journal
-	"<DEL> j t" 'org-roam-dailies-goto-today
-	"<DEL> j T" 'org-roam-dailies-goto-date
-	"<DEL> j n" 'org-roam-dailies-goto-tomorrow
-	"<DEL> j p" 'org-roam-dailies-goto-yesterday
-	"<DEL> J T" 'org-roam-dailies-capture-today
-	"<DEL> J N" 'org-roam-dailies-capture-tomorrow
-	"<DEL> J P" 'org-roam-dailies-capture-yesterday
+	"<DEL> j t" #'org-roam-dailies-goto-today
+	"<DEL> j T" #'org-roam-dailies-goto-date
+	"<DEL> j n" #'org-roam-dailies-goto-tomorrow
+	"<DEL> j p" #'org-roam-dailies-goto-yesterday
+	"<DEL> J T" #'org-roam-dailies-capture-today
+	"<DEL> J N" #'org-roam-dailies-capture-tomorrow
+	"<DEL> J P" #'org-roam-dailies-capture-yesterday
 	)  ;; spacemacs/set-leader-keys
