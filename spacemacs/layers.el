@@ -449,6 +449,14 @@
 		typescript-fmt-on-save t)
 	 protobuf
 
+	 (buck ;; ~/.config/spacemacs/distro/private/buck/README.org
+		:variables
+		buck-enable-local-keys t
+		buck-enable-global-keys t
+		buck-global-prefix "SPC B"
+		buck-enable-lsp t
+		)
+
 	 graphviz
 
 	 (sql  ;; https://www.spacemacs.org/layers/+lang/sql/README.html
