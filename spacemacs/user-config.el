@@ -198,7 +198,7 @@
 	)
 
 (spacemacs/set-leader-keys
-	"B" 'helm-bookmarks
+	"F" 'helm-bookmarks
 	)
 
 (spacemacs/set-leader-keys
