@@ -527,6 +527,12 @@
 		org-roam-directory "~/Notes/"
 		org-enable-roam-ui t
 		org-roam-graph-viewer (executable-find "librewolf")
+		org-roam-file-exclude-regexp '(
+																	 ".cache/"
+																	 "buck-out/"
+																	 "data/"
+																	 "target/"
+																	 )
 
 		org-roam-capture-templates '(
 																 ("d" "default" plain "%?"
