@@ -526,6 +526,7 @@
 		org-roam-complete-everywhere t
 		org-roam-directory "~/Notes/"
 		org-enable-roam-ui t
+		org-roam-graph-viewer (executable-find "librewolf")
 
 		org-roam-capture-templates '(
 																 ("d" "default" plain "%?"
